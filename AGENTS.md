@@ -16,6 +16,7 @@
 - Deployed by GitHub Pages from the `dev` branch, root `/`. Whatever lands on `dev` goes live.
 
 ## Conventions
+- Default branch is `dev`: branch from `dev`, open PRs into `dev` (there is no `main`).
 - Conventional Commits, one topic per PR.
 - No new dependency without a reason in the PR. Keep the site static: no build step.
 - Every user-facing string exists in French and English: `interfaceText` in `script.js`, and `translations.en` in `puzzle.json` for puzzle content.

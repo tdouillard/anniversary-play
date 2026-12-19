@@ -74,10 +74,10 @@ The site is published from the `dev` branch, repository root (`/`). To set it up
 
 ## Contributing
 
-1. Create a branch: `feat/<topic>` or `fix/<topic>`.
+1. Branch from `dev` (the default branch): `feat/<topic>` or `fix/<topic>`.
 2. There are no automated tests. Serve the site and check that the grid builds (no loading error, nothing in the console), that words can be solved, and that the FR / EN switch works.
 3. Commits follow Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`).
-4. Open a PR with a short description, and a screenshot for UI changes.
+4. Open a PR against `dev` with a short description, and a screenshot for UI changes.
 
 Details in [CONTRIBUTING.md](CONTRIBUTING.md). Coding agents: see [AGENTS.md](AGENTS.md).
 
