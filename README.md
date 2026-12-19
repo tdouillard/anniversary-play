@@ -1,5 +1,7 @@
 # Les mots surprises
 
+[![Hub](https://img.shields.io/badge/listed%20on-Hub-5b6cff)](https://hub.tdouillard.fr/)
+
 Static French crossword game, designed to run directly on GitHub Pages. The board is generated in the browser from `puzzle.json`; no build step or server-side code is required.
 
 ## Run locally
