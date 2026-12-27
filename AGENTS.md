@@ -18,6 +18,7 @@
 ## Conventions
 - Default branch is `dev`: branch from `dev`, open PRs into `dev` (there is no `main`).
 - Conventional Commits, one topic per PR.
+- Every change players can notice adds a version at the top of `CHANGELOG.md` in the same commit or PR (feature = minor, fix = patch; docs, CI and internal changes need none). This repo has no `package.json`, so the changelog alone holds the version.
 - No new dependency without a reason in the PR. Keep the site static: no build step.
 - Every user-facing string exists in French and English: `interfaceText` in `script.js`, and `translations.en` in `puzzle.json` for puzzle content.
 - Word `id`s in `puzzle.json` are the keys of the English clues. Change both together.

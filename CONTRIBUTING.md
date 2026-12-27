@@ -32,6 +32,10 @@ There are no automated tests. Before opening a PR, check that:
 
 See *Edit the puzzle* in the [README](README.md). Every word needs an English clue under `translations.en.words`, keyed by the word `id`. Every theme needs an English entry under `translations.en.themes`.
 
+## Changelog
+
+A change players can notice adds a version at the top of [`CHANGELOG.md`](CHANGELOG.md): a feature bumps the minor version, a fix the patch version. Docs, CI and internal changes need none. CI checks the format and the order of the changelog.
+
 ## Screenshots
 
 After a visible UI change, refresh the PNGs in `screenshots/` (1280x800, taken from the running site).

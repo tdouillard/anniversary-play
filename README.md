@@ -52,6 +52,7 @@ index.html         page markup (French by default, translated at runtime)
 script.js          grid generation, input handling, reveals, FR/EN interface text
 styles.css         layout and theme, including the mobile layout
 puzzle.json        puzzle content: themes, words, clues, English translations
+CHANGELOG.md       versions of the game, newest first
 result-asset.png   picture shown when the puzzle is complete
 screenshots/       README screenshots
 ```
